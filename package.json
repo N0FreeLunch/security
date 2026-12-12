@@ -1,0 +1,16 @@
+{
+  "name": "security-handbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud, Application, Database, and SDLC Security Knowledge Base (ja / ko / en)",
+  "scripts": {
+    "i18n:check": "node scripts/check-i18n.mjs",
+    "i18n:stub": "node scripts/check-i18n.mjs --stub",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "node scripts/check-i18n.mjs && vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
