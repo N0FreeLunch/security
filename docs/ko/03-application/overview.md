@@ -5,8 +5,8 @@
 ## 정리해 나갈 토픽
 
 - [인증·인가 (OAuth2 / OIDC / JWT)](/ko/03-application/authentication-and-authz)
+- [API 보안 및 부정 이용 대책 (마스킹·복수 키·이상 감지)](/ko/03-application/api-security-and-abuse-prevention)
 - 입력 검증·인젝션 대책 (SQLi / XSS / SSRF) (추후 추가)
-- API 보안 (Rate Limit / CORS / BOLA·IDOR 대책) (추후 추가)
 - 프론트엔드 보안 (CSP / CSRF / Cookie 속성) (추후 추가)
 - 서플라이 체인·의존성 관리 (SBOM / Dependabot) (추후 추가)
 

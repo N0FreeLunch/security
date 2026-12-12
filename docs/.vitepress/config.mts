@@ -23,7 +23,8 @@ const jaSidebar = [
     collapsed: false,
     items: [
       { text: 'アプリケーションセキュリティ概要', link: '/03-application/overview' },
-      { text: '認証・認可 (OAuth2 / OIDC / JWT)', link: '/03-application/authentication-and-authz' }
+      { text: '認証・認可 (OAuth2 / OIDC / JWT)', link: '/03-application/authentication-and-authz' },
+      { text: 'API セキュリティと不正利用対策', link: '/03-application/api-security-and-abuse-prevention' }
     ]
   },
   {
@@ -82,7 +83,8 @@ const koSidebar = [
     collapsed: false,
     items: [
       { text: '애플리케이션 보안 개요', link: '/ko/03-application/overview' },
-      { text: '인증·인가 (OAuth2 / OIDC / JWT)', link: '/ko/03-application/authentication-and-authz' }
+      { text: '인증·인가 (OAuth2 / OIDC / JWT)', link: '/ko/03-application/authentication-and-authz' },
+      { text: 'API 보안 및 부정 이용 대책', link: '/ko/03-application/api-security-and-abuse-prevention' }
     ]
   },
   {
@@ -141,7 +143,8 @@ const enSidebar = [
     collapsed: false,
     items: [
       { text: 'Application Security Overview', link: '/en/03-application/overview' },
-      { text: 'AuthN & AuthZ (OAuth2 / OIDC / JWT)', link: '/en/03-application/authentication-and-authz' }
+      { text: 'AuthN & AuthZ (OAuth2 / OIDC / JWT)', link: '/en/03-application/authentication-and-authz' },
+      { text: 'API Security & Abuse Prevention', link: '/en/03-application/api-security-and-abuse-prevention' }
     ]
   },
   {

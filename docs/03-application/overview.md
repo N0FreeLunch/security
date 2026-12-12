@@ -5,8 +5,8 @@
 ## 整理していくトピック
 
 - [認証・認可 (OAuth2 / OIDC / JWT)](/03-application/authentication-and-authz)
+- [API セキュリティと不正利用対策（マスキング・複数キー・不正検知）](/03-application/api-security-and-abuse-prevention)
 - 入力検証・インジェクション対策（SQLi / XSS / SSRF）（今後追加）
-- API セキュリティ（Rate Limit / CORS / BOLA・IDOR 対策）（今後追加）
 - フロントエンドセキュリティ（CSP / CSRF / Cookie 属性）（今後追加）
 - サプライチェーン・依存関係管理（SBOM / Dependabot）（今後追加）
 
